@@ -1,5 +1,9 @@
 # Embedded Water Cooler System
 
+Video Demo Link: https://www.youtube.com/shorts/RGbCBBSLZLI
+
+![Project Screenshot](cpefinalcircuit.png)
+
 An Arduino-based embedded control system designed to automate an evaporative water cooler through environmental monitoring, finite state machine logic, and real-time hardware control.
 
 Developed as a final project for **CPE 301 – Embedded Systems Design** at the University of Nevada, Reno.
